@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Interactive Image Gallery</h1>
+        <p>Click on any image to view in full screen mode!</p>
+    </header>
+
+    <div class="gallery-container">
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600" alt="Nature Landscape" class="gallery-img">
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1511884642898-4c92249e20b6?w=600" alt="Beautiful Mountains" class="gallery-img">
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600" alt="Green Forest" class="gallery-img">
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=600" alt="Sunset Valley" class="gallery-img">
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=600" alt="Serene River" class="gallery-img">
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=600" alt="Autumn Woods" class="gallery-img">
+        </div>
+    </div>
+
+    <!-- Lightbox Modal for Full Screen Image Click -->
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Lightbox View">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
